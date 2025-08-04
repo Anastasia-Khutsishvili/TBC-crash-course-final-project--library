@@ -1,0 +1,58 @@
+[
+  {
+    "id": 1,
+    "title": "Harry Potter and the Chamber of Secrets",
+    "author": "N.H. Kleinbaum",
+    "rate": 9.5,
+    "status": "wakitxuli",
+    "genre": "fentezi"
+  },
+  {
+    "id": 2,
+    "title": "Harry Potter",
+    "author": "J.K Rowling",
+    "rate": 9.5,
+    "status": "wakitxuli",
+    "genre": "fentezi"
+  },
+  {
+    "id": 3,
+    "title": "Patara Qalebi",
+    "author": "Louisa May Alcott",
+    "rate": 10.0,
+    "status": "wakitxuli",
+    "genre": "klasika"
+  },
+  {
+    "id": 4,
+    "title": "Tetri Ghameebi",
+    "author": "Fyodor Dostoevsky",
+    "rate": 8.0,
+    "status": "wakitxuli",
+    "genre": "klasika"
+  },
+  {
+    "id": 5,
+    "title": "Sherlock Holmes",
+    "author": "Arthur Conan Doyle",
+    "rate": 9.5,
+    "status": "wakitxuli",
+    "genre": "deteqtivi"
+  },
+  {
+    "id": 6,
+    "title": "Wignis Qurdi",
+    "author": "Markus Zusak",
+    "rate": 8.5,
+    "status": "wakitxuli",
+    "genre": "fiction"
+  },
+  {
+    "id": 7,
+    "title": "Vefxistyaosani",
+    "author": "Shota Rustaveli",
+    "rate": 10.0,
+    "status": "wakitxuli",
+    "genre": "poema"
+  }
+]
